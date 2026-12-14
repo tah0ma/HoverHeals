@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Hover Heals
+## Notes: Limits the built-in mouseover casting to unit frames. Nameplates and characters in the world no longer count.
+## Version: 1.0.0
+## Category: Combat
+## SavedVariables: HoverHealsDB
+## SavedVariablesPerCharacter: HoverHealsCharDB
+
+HoverHeals.lua
